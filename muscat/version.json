@@ -9,7 +9,7 @@
       "hotfix": false
     },
     "common": {
-      "version": "common-20261127174339",
+      "version": "common-20261130093422",
       "hotfix": false
     },
     "host": {
@@ -21,7 +21,7 @@
       "hotfix": false
     },
     "manipulate": {
-      "version": "manipulate-20261125134758",
+      "version": "manipulate-20261130093422",
       "hotfix": false
     },
     "rby1": {
@@ -29,7 +29,7 @@
       "hotfix": false
     }
   },
-  "total": "20261127174339",
-  "new_version": "20261127174339",
+  "total": "20261130093422",
+  "new_version": "20261130093422",
   "branch": "develop"
 }
