@@ -5,11 +5,11 @@
       "hotfix": false
     },
     "amr": {
-      "version": "0.11.7",
+      "version": "0.12.1",
       "hotfix": false
     },
     "common": {
-      "version": "0.11.15",
+      "version": "0.12.1",
       "hotfix": false
     },
     "host": {
@@ -33,7 +33,7 @@
       "hotfix": false
     }
   },
-  "total": "0.11.13",
-  "new_version": "0.11.13",
+  "total": "0.12.1",
+  "new_version": "0.12.1",
   "branch": "main"
 }
