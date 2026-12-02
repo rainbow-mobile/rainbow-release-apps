@@ -1,11 +1,11 @@
-version: 1.1.5
+version: 1.1.6
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.5/muscat-1.1.5-mac-arm64.zip
-    sha512: jzfEA2f3/DRj3ug/v+IeFsXjvivgBLzq0oko/FFN2GDyqshuL5sGQNmKEACgJGQofik/PrnkQuKsZpK3dO9Dew==
-    size: 99312343
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.5/muscat-1.1.5-mac-arm64.dmg
-    sha512: Uo60Tt868H9eoCXi09JhyFzzL90tsR9Q33wGIS2UOFqjEGihWFQhxCIMYAN6TEeL9BBgx/tY2j7Uhsd+qgZ1hA==
-    size: 99644559
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.5/muscat-1.1.5-mac-arm64.zip
-sha512: jzfEA2f3/DRj3ug/v+IeFsXjvivgBLzq0oko/FFN2GDyqshuL5sGQNmKEACgJGQofik/PrnkQuKsZpK3dO9Dew==
-releaseDate: '2026-11-26T06:25:20.180Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-mac-arm64.zip
+    sha512: JMVo6UEeI5+EA5CPssgICjc2/22WSEWW/9XsBHwFgR0MrI+hYMgIarOlgmHd8jhTJ72/sCNE976wGx7H3IKCYA==
+    size: 99492353
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-mac-arm64.dmg
+    sha512: K9IusENi1r4WgSinlXLA0VKTolqu/pKdM4k2sP49R9/ctCdHpz3bw+7eqr2lvaTILgowp9xt4z/gHj7wjjCqZg==
+    size: 99975579
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-mac-arm64.zip
+sha512: JMVo6UEeI5+EA5CPssgICjc2/22WSEWW/9XsBHwFgR0MrI+hYMgIarOlgmHd8jhTJ72/sCNE976wGx7H3IKCYA==
+releaseDate: '2026-12-02T10:08:43.783Z'
