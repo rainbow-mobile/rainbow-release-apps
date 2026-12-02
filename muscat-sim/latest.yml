@@ -1,14 +1,14 @@
-version: 0.11.12
+version: 0.12.1
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.11.12/muscat-sim-0.11.12-win.exe
-    sha512: LbWsgnk6qVOighUFPcyzuG5MnSs8X1QZk3u99X/PEYAv5ntQMe2djexaax9Zmow9g9oG9uFKqi6NUQjhXY/Rfg==
-    size: 233857071
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.11.12/muscat-sim-0.11.12-win-x64.exe
-    sha512: j0cJuQNQxi+x8XlQS3at1twqdZvN7nZv8ZTMzQC1gfMqaPGZJRvleDKh1qsgofaoclUtqnrxvwGYmIMLGBUepg==
-    size: 118547729
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.11.12/muscat-sim-0.11.12-win-arm64.exe
-    sha512: EgGQMivVz4emei6wxQPcJyMQ1bVZSefdoIeUR0G1LBhk71ML2oaygHq9AlWf4cc2yZ3cEc1PXAHaaw08X3WIMw==
-    size: 115883593
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.11.12/muscat-sim-0.11.12-win.exe
-sha512: LbWsgnk6qVOighUFPcyzuG5MnSs8X1QZk3u99X/PEYAv5ntQMe2djexaax9Zmow9g9oG9uFKqi6NUQjhXY/Rfg==
-releaseDate: '2026-11-25T06:07:45.779Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.1/muscat-sim-0.12.1-win.exe
+    sha512: ndDhPQuGoX6pUn8xX4MzT4h/WEb73CgfQh+ocV1aXk/MYSdNfsMuG1imUVT06s/fiUlFzkQbM+7lwgV+5IkAaQ==
+    size: 233244427
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.1/muscat-sim-0.12.1-win-x64.exe
+    sha512: RqHu0Yl5Gix5Z3NPz0fpNqBGAShrfJ7a39fl8CoEzysMLMT3GQThpibiM5GK5hXO4JjZIqx3ILRiI6DAHk8hlg==
+    size: 118229272
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.1/muscat-sim-0.12.1-win-arm64.exe
+    sha512: ydAGQjebHFd1erFZvqcc7Ra2TVg4UB7EIDswnSHiR/stvaqcTlpkUzh/i2pfsi76QvIc14EwZA/ugLK3Rfm+/w==
+    size: 115563007
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.1/muscat-sim-0.12.1-win.exe
+sha512: ndDhPQuGoX6pUn8xX4MzT4h/WEb73CgfQh+ocV1aXk/MYSdNfsMuG1imUVT06s/fiUlFzkQbM+7lwgV+5IkAaQ==
+releaseDate: '2026-12-02T10:44:01.060Z'
