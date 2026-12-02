@@ -5,11 +5,11 @@
       "hotfix": false
     },
     "amr": {
-      "version": "amr-20261201134806",
+      "version": "amr-20261202141557",
       "hotfix": false
     },
     "common": {
-      "version": "common-20261201134806",
+      "version": "common-20261202141557",
       "hotfix": false
     },
     "host": {
@@ -29,7 +29,7 @@
       "hotfix": false
     }
   },
-  "total": "20261201134806",
-  "new_version": "20261201134806",
+  "total": "20261202141557",
+  "new_version": "20261202141557",
   "branch": "develop"
 }
