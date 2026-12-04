@@ -5,7 +5,7 @@
       "hotfix": false
     },
     "amr": {
-      "version": "amr-20261204111136",
+      "version": "amr-20261204125233",
       "hotfix": false
     },
     "common": {
@@ -21,15 +21,15 @@
       "hotfix": false
     },
     "manipulate": {
-      "version": "manipulate-20261203100024",
+      "version": "manipulate-20261204125233",
       "hotfix": false
     },
     "rby1": {
-      "version": "rby1-20261008163143",
+      "version": "rby1-20261204125233",
       "hotfix": false
     }
   },
-  "total": "20261204111136",
-  "new_version": "20261204111136",
+  "total": "20261204125233",
+  "new_version": "20261204125233",
   "branch": "develop"
 }
