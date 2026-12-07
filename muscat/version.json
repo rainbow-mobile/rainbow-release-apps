@@ -5,7 +5,7 @@
       "hotfix": false
     },
     "amr": {
-      "version": "amr-20261204125233",
+      "version": "amr-20261207144129",
       "hotfix": false
     },
     "common": {
@@ -29,7 +29,7 @@
       "hotfix": false
     }
   },
-  "total": "20261207132817",
-  "new_version": "20261207132817",
+  "total": "20261207144129",
+  "new_version": "20261207144129",
   "branch": "develop"
 }
