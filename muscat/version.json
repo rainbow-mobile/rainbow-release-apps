@@ -9,11 +9,11 @@
       "hotfix": false
     },
     "common": {
-      "version": "common-20261208102517",
+      "version": "common-20261208114737",
       "hotfix": false
     },
     "host": {
-      "version": "host-20261208102517",
+      "version": "host-20261208114737",
       "hotfix": false
     },
     "log": {
@@ -29,7 +29,7 @@
       "hotfix": false
     }
   },
-  "total": "20261208102517",
-  "new_version": "20261208102517",
+  "total": "20261208114737",
+  "new_version": "20261208114737",
   "branch": "develop"
 }
