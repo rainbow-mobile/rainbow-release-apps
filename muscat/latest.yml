@@ -1,8 +1,8 @@
-version: 1.1.6
+version: 1.1.7
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-win-x64.exe
-    sha512: 5gqp2VyrqdtnW+UsDUdWKEBFn0i1zMo6Wen0TsAuEC7PtOx3qc2K1s7YfYq7f9ZMxSNXImAdE33yvpzQ414cOA==
-    size: 81583373
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-win-x64.exe
-sha512: 5gqp2VyrqdtnW+UsDUdWKEBFn0i1zMo6Wen0TsAuEC7PtOx3qc2K1s7YfYq7f9ZMxSNXImAdE33yvpzQ414cOA==
-releaseDate: '2026-12-02T10:10:19.511Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.7/muscat-1.1.7-win-x64.exe
+    sha512: yXF8+FGf6Yvhl5nNguX+QaghaE3ciXosK3lewrAl3vZd/YUrnZUX72Lcm5fL1DyEahNJjZthnfMFERBo7XKjXg==
+    size: 81585381
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.7/muscat-1.1.7-win-x64.exe
+sha512: yXF8+FGf6Yvhl5nNguX+QaghaE3ciXosK3lewrAl3vZd/YUrnZUX72Lcm5fL1DyEahNJjZthnfMFERBo7XKjXg==
+releaseDate: '2026-12-10T09:08:02.343Z'

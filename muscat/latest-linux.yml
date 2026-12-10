@@ -1,12 +1,12 @@
-version: 1.1.6
+version: 1.1.7
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-linux-x86_64.AppImage
-    sha512: soutwWLUq3UmbI/spuYYUFF9RIMJJ4VEAK+el6D9L/BEakzZfs/fbS8mgOAI+Oq3zvjULAo7Kot3Pzye7kyD7A==
-    size: 112323442
-    blockMapSize: 117638
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-linux-amd64.deb
-    sha512: AF6HCrnEH/jaRP8/h+NJwGQKZGIXii7u2Jz9tUv1b343LdxYS+BKaJv2TN7jH9PPcnjahhIvzulWre/6ZPodbw==
-    size: 88692076
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.6/muscat-1.1.6-linux-x86_64.AppImage
-sha512: soutwWLUq3UmbI/spuYYUFF9RIMJJ4VEAK+el6D9L/BEakzZfs/fbS8mgOAI+Oq3zvjULAo7Kot3Pzye7kyD7A==
-releaseDate: '2026-12-02T10:16:50.112Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.7/muscat-1.1.7-linux-x86_64.AppImage
+    sha512: sv57FWlVRnPmmHAWK4QbGKGTDMidagK+O/hPWsw9Skx0Hfto+3oJq7mZ6vGvbeoTm3R4fO7PGBI9ozgVglnrTw==
+    size: 112327464
+    blockMapSize: 117564
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.7/muscat-1.1.7-linux-amd64.deb
+    sha512: cWx72szWpb6hFKoDKKohPXUsu+/WfULHgV7btLTtxcW8Zec9S7CZJJPJy8O+Ia1l894W5n82LVfRlT9BjHhB+g==
+    size: 88693472
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-v1.1.7/muscat-1.1.7-linux-x86_64.AppImage
+sha512: sv57FWlVRnPmmHAWK4QbGKGTDMidagK+O/hPWsw9Skx0Hfto+3oJq7mZ6vGvbeoTm3R4fO7PGBI9ozgVglnrTw==
+releaseDate: '2026-12-10T09:09:22.813Z'
