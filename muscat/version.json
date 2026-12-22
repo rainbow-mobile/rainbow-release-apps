@@ -5,7 +5,7 @@
       "hotfix": false
     },
     "amr": {
-      "version": "0.12.5",
+      "version": "0.12.6",
       "hotfix": false
     },
     "common": {
@@ -33,7 +33,7 @@
       "hotfix": false
     }
   },
-  "total": "0.12.9",
+  "total": "0.12.10",
   "branch": "main",
-  "new_version": "0.12.9"
+  "new_version": "0.12.10"
 }
