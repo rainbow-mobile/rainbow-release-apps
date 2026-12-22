@@ -13,7 +13,7 @@
       "hotfix": false
     },
     "host": {
-      "version": "0.12.5",
+      "version": "0.12.6",
       "hotfix": false
     },
     "log": {
@@ -33,7 +33,7 @@
       "hotfix": false
     }
   },
-  "total": "0.12.7",
-  "new_version": "0.12.7",
-  "branch": "main"
+  "total": "0.12.8",
+  "branch": "main",
+  "new_version": "0.12.8"
 }
