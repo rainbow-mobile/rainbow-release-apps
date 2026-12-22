@@ -5,11 +5,11 @@
       "hotfix": false
     },
     "amr": {
-      "version": "amr-20261222100757",
+      "version": "amr-20261222104110",
       "hotfix": false
     },
     "common": {
-      "version": "common-20261222100757",
+      "version": "common-20261222104110",
       "hotfix": false
     },
     "host": {
@@ -21,7 +21,7 @@
       "hotfix": false
     },
     "manipulate": {
-      "version": "manipulate-20261221145639",
+      "version": "manipulate-20261222102352",
       "hotfix": false
     },
     "rby1": {
@@ -33,7 +33,7 @@
       "hotfix": false
     }
   },
-  "total": "20261222100757",
+  "total": "20261222104110",
   "branch": "develop",
-  "new_version": "20261222100757"
+  "new_version": "20261222104110"
 }
