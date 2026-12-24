@@ -1,14 +1,14 @@
-version: 0.12.2
+version: 0.12.3
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.2/muscat-sim-0.12.2-win.exe
-    sha512: oT2jOsRi1OaK187twkwlnF/RZYtcrC+VfGNx3HzguWnylk4NfjdFtGQBV4TJ3JCY8FkSge5Tmi25dqkkormYIQ==
-    size: 237474213
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.2/muscat-sim-0.12.2-win-x64.exe
-    sha512: UIf1uhAX8BZk6mstSj57ZEEwpwyaM13p/CNO0bjtek4DvYxCxPHt4Q4aV7uJyvU4R4XZApecf3wp15rv18iwUw==
-    size: 120344192
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.2/muscat-sim-0.12.2-win-arm64.exe
-    sha512: u7RQekuoyotM0bwAT6FrJuE21Gu1L1IKjwUNOZv0qUzton2kJr8z7aJsMf5Cm/OcdOYiL2LmCbrPoeVZK3LMKg==
-    size: 117677877
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.2/muscat-sim-0.12.2-win.exe
-sha512: oT2jOsRi1OaK187twkwlnF/RZYtcrC+VfGNx3HzguWnylk4NfjdFtGQBV4TJ3JCY8FkSge5Tmi25dqkkormYIQ==
-releaseDate: '2026-12-22T08:11:16.287Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-win.exe
+    sha512: i8XY0q1UeH+PEXGA6aSGwaX9E33jDeYKHg/qSr42Zt8TK8onxHx7p8pbNh44+hyvUu6rssK/7s7biyQaq+0cxw==
+    size: 237485730
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-win-x64.exe
+    sha512: c1HUXnk4zf5/5jxMb6guBQ9kXj8JZV6ItZB/2XsNi6pNkcz7lO8N1eAD25o4yFzLfh3TOmtphtMYvhEdHB0RSA==
+    size: 120349963
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-win-arm64.exe
+    sha512: bOqk4XVkOiY2ag8Khzhp7cbwTW09dMWmNDeAIdc37DA7dSNSHfVd/sQ2EkRtQRIaHEA5gSjTdyBR7Yrgd7f3iA==
+    size: 117683612
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-win.exe
+sha512: i8XY0q1UeH+PEXGA6aSGwaX9E33jDeYKHg/qSr42Zt8TK8onxHx7p8pbNh44+hyvUu6rssK/7s7biyQaq+0cxw==
+releaseDate: '2026-12-24T04:18:17.794Z'
