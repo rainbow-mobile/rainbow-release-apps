@@ -1,39 +1,39 @@
 {
   "services": {
     "accessory": {
-      "version": "accessory-20261209132215",
+      "version": "accessory-20261228182850",
       "hotfix": false
     },
     "amr": {
-      "version": "amr-20261222104110",
+      "version": "amr-20261228182850",
       "hotfix": false
     },
     "common": {
-      "version": "common-20261228094836",
+      "version": "common-20261228182850",
       "hotfix": false
     },
     "host": {
-      "version": "host-20261222111315",
+      "version": "host-20261228182850",
       "hotfix": false
     },
     "log": {
-      "version": "log-20261209132215",
+      "version": "log-20261228182850",
       "hotfix": false
     },
     "manipulate": {
-      "version": "manipulate-20261224134351",
+      "version": "manipulate-20261228182850",
       "hotfix": false
     },
     "rby1": {
-      "version": "rby1-20261209132215",
+      "version": "rby1-20261228182850",
       "hotfix": false
     },
     "vision": {
-      "version": "vision-20261209132215",
+      "version": "vision-20261228182850",
       "hotfix": false
     }
   },
-  "total": "20261228094836",
+  "total": "20261228182850",
   "branch": "develop",
-  "new_version": "20261228094836"
+  "new_version": "20261228182850"
 }
