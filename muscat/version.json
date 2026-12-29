@@ -5,27 +5,27 @@
       "hotfix": false
     },
     "amr": {
-      "version": "0.12.6",
+      "version": "0.12.7",
       "hotfix": false
     },
     "common": {
-      "version": "0.12.8",
+      "version": "0.12.9",
       "hotfix": false
     },
     "host": {
-      "version": "0.12.6",
+      "version": "0.12.7",
       "hotfix": false
     },
     "log": {
-      "version": "0.11.3",
+      "version": "0.12.1",
       "hotfix": false
     },
     "manipulate": {
-      "version": "0.12.2",
+      "version": "0.12.3",
       "hotfix": false
     },
     "rby1": {
-      "version": "0.12.1",
+      "version": "0.12.2",
       "hotfix": false
     },
     "vision": {
@@ -33,7 +33,7 @@
       "hotfix": false
     }
   },
-  "total": "0.12.10",
+  "total": "0.12.11",
   "branch": "main",
-  "new_version": "0.12.10"
+  "new_version": "0.12.11"
 }
