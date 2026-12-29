@@ -1,12 +1,12 @@
-version: 0.12.3
+version: 0.12.4
 files:
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-linux-x86_64.AppImage
-    sha512: IC9LGi7wbjzBMqFENn8b4qilbs7sy1UDE5JxIgFZwbg+05TG8oX+X1ndjd1l20cyaKBg0aEvTPqibsZrYq1rxg==
-    size: 148659520
-    blockMapSize: 154964
-  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-linux-amd64.deb
-    sha512: 3b0wnx6/AbLJ6kNZfcVm9s+3Fa8aqGoUMo47rc3HADC+8nnr+aHGtUuWaFDKbJv0zkeqFogtEMJ533SyDr7cpw==
-    size: 126787160
-path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.3/muscat-sim-0.12.3-linux-x86_64.AppImage
-sha512: IC9LGi7wbjzBMqFENn8b4qilbs7sy1UDE5JxIgFZwbg+05TG8oX+X1ndjd1l20cyaKBg0aEvTPqibsZrYq1rxg==
-releaseDate: '2026-12-24T04:25:37.115Z'
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.4/muscat-sim-0.12.4-linux-x86_64.AppImage
+    sha512: Nw581vwcmXL/+TPjyoce0AOt0ciAbpabtl08YGfLABr63CwfhMJDGTHvClPLR0YfTDNF8WGZc+GWgUZCzoB9/g==
+    size: 148667809
+    blockMapSize: 155061
+  - url: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.4/muscat-sim-0.12.4-linux-amd64.deb
+    sha512: rSwo56rVIUTOi4fY+Mfp6tGQUi1f1HSPWJ4MYKc4faS0hURNm3QU/aVubixPAF1ehbVFrUZ5ebeFR1zPquYuyw==
+    size: 126879640
+path: https://github.com/rainbow-mobile/rainbow-release-apps/releases/download/muscat-sim-v0.12.4/muscat-sim-0.12.4-linux-x86_64.AppImage
+sha512: Nw581vwcmXL/+TPjyoce0AOt0ciAbpabtl08YGfLABr63CwfhMJDGTHvClPLR0YfTDNF8WGZc+GWgUZCzoB9/g==
+releaseDate: '2026-12-29T07:56:54.230Z'
